@@ -27,9 +27,9 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Morada Natalina">
 <meta property="og:title" content="Morada Natalina · Decoração de Natal">
-<meta property="og:description" content="Projetor de Natal e velas de LED para um Natal acolhedor, sem fogo e sem tomada. Peça a tempo de chegar antes do Natal.">
+<meta property="og:description" content="Projetor de Natal e velas de LED para um Natal acolhedor, sem fogo e sem instalação. Peça a tempo de chegar antes do Natal.">
 <meta property="og:url" content="https://natal.moradamansa.com.br/">
-<meta property="og:image" content="https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S98f0633514fd4868b109ce5476cd3ba0O.webp?width=1200"><!-- 1200x630 px, JPG/WebP, URL absoluta -->
+<meta property="og:image" content="https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S98f0633514fd4868b109ce5476cd3ba0O.webp?width=1200&height=630&crop=center&format=pjpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><!-- 1200x630 px, JPG/WebP, URL absoluta -->
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -58,7 +58,7 @@ window.MN_CONFIG = {
 
   /* --- Prazo real do Natal (gera a urgência honesta, sem contagem falsa) - */
   natal: {
-    dataLimitePedido: "2026-12-12",          // Sul/Sudeste (ADR do prazo de Natal). Demais regiões: 05/12.
+    dataLimitePedido: "2026-12-07",          // Sul/Sudeste (ADR-020: cabe no prazo máximo de 12 dias úteis). Demais regiões: 05/12.
     regioesTexto: "Sul e Sudeste; para as demais regiões, peça até 05/12"
   },
 
@@ -113,15 +113,16 @@ window.MN_CONFIG = {
     {
       id: "velas", categoria: "velas",
       nome: "Velas de LED com Controle Remoto",
-      descricao: "Velinhas que tremulam como chama de verdade e acendem todas juntas pelo controle. Sem fogo, sem fumaça, seguras perto de crianças e pets. Pilhas CR2032 não inclusas.",
-      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Sb3214f8ba67f4a9b89140f44f5c2b102w.webp",
+      descricao: "Velinhas que tremulam como chama de verdade e acendem todas juntas pelo controle. Sem fogo, sem fumaça, seguras perto de crianças e pets. No kit de 12: a luz âmbar tem o corpo dourado; a efeito cera tem a borda irregular, como vela derretida. Pilhas CR2032 não inclusas.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Sce2fd57f701542caa9e19be1c3aade63b.webp",
       selo: "Sem fogo",
       rotuloVariante: "Kit",
       variantes: [
-        { nome: "6 velas",              preco: 109.9, precoDe: "", variantId: "42932254670930" },
-        { nome: "12 velas luz âmbar",   preco: 149.9, precoDe: "", variantId: "42932254605394" },
-        { nome: "12 velas efeito cera", preco: 169.9, precoDe: "", variantId: "42932254572626" },
-        { nome: "24 velas",             preco: 279.9, precoDe: "", variantId: "42932254638162" }
+        // imagem (opcional) = foto que aparece no card quando o kit é escolhido
+        { nome: "6 velas",              preco: 109.9, precoDe: "", variantId: "42932254670930", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Sd35c189bf65345a7985ad5e711f6543b4.webp" },
+        { nome: "12 velas luz âmbar",   preco: 149.9, precoDe: "", variantId: "42932254605394", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S387f0ab9dfef4765960599749707eaefi.webp" },
+        { nome: "12 velas efeito cera", preco: 169.9, precoDe: "", variantId: "42932254572626", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S54055043040541af90c5168ce444ff2aU.webp" },
+        { nome: "24 velas",             preco: 279.9, precoDe: "", variantId: "42932254638162", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Sa950f72a3c1d46d7bf648e58826598aa0.webp" }
       ]
     }
   ],
@@ -405,6 +406,10 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
 .bag-items{flex:1;overflow-y:auto;padding:8px 20px;list-style:none;margin:0}
 .bag-items li{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:.92rem}
 .bag-items li small{color:var(--muted);display:block}
+.bag-qty{display:inline-flex;align-items:center;gap:2px;margin-top:6px;border:1.5px solid var(--line);border-radius:999px}
+.bag-qty button{width:34px;height:34px;border:0;background:none;font:700 1.05rem var(--sans);color:var(--ink);cursor:pointer;border-radius:999px}
+.bag-qty button:hover{background:var(--cream-200)}
+.bag-qty output{min-width:22px;text-align:center;font-weight:700}
 .bag-items .rm{grid-column:1/-1;justify-self:start;background:none;border:0;color:var(--cherry);font:600 .8rem var(--sans);cursor:pointer;padding:0;text-decoration:underline}
 .bag-empty{padding:40px 20px;text-align:center;color:var(--muted)}
 .bag-foot{padding:18px 20px calc(18px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--paper)}
@@ -477,7 +482,7 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
     <div>
       <p class="eyebrow">Natal 2026 · Coleção Morada Natalina</p>
       <h1 id="hero-title">A casa acesa, <em>do jeitinho</em> que o Natal pede.</h1>
-      <p class="lead">Cenas de Natal projetadas no teto e velinhas de luz quente que acendem pelo controle. Sem fogo, sem tomada e com tempo de chegar antes da ceia.</p>
+      <p class="lead">Cenas de Natal projetadas no teto e velinhas de luz quente que acendem pelo controle. Sem fogo, sem instalação e com tempo de chegar antes da ceia.</p>
       <div class="hero-cta">
         <a class="btn btn--gold" href="#produtos">Ver produtos</a>
         <a class="btn btn--ghost" href="#kits" id="hero-kits">Ver kits</a>
@@ -601,7 +606,7 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
       </article>
       <article class="benefit">
         <svg aria-hidden="true"><use href="#i-bolt"/></svg>
-        <h3>Luz sem fogo e sem tomada</h3>
+        <h3>Luz sem fogo e sem instalação</h3>
         <p id="ben-seguranca">O projetor liga no USB (carregador de celular) e as velas funcionam a pilha. Nada de 110/220 V nem chama perto da toalha.</p>
       </article>
       <article class="benefit">
@@ -795,7 +800,7 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
     add(it){  if (metaOn) fbq("track","AddToCart",{content_ids:[String(it.variantId)],content_name:it.nome,content_type:"product",value:(it.preco||0)*it.qtd,currency:"BRL"});
               if (gaOn) gtag("event","add_to_cart",{currency:"BRL",value:(it.preco||0)*it.qtd,items:[gaItem(it)]}); },
     checkout(items){ const value = items.reduce((s,i)=>s+(i.preco||0)*i.qtd,0);
-              if (metaOn) fbq("track","InitiateCheckout",{content_ids:items.map(i=>String(i.variantId)),content_type:"product",num_items:items.reduce((s,i)=>s+i.qtd,0),value,currency:"BRL"});
+              // Meta InitiateCheckout: NÃO disparar aqui. O checkout da Shopify já envia pelo servidor (evitar contagem dupla).
               if (gaOn) gtag("event","begin_checkout",{currency:"BRL",value,items:items.map(gaItem)}); }
   };
 
@@ -824,6 +829,12 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
   const KEY = "mn_sacola_v1";
   let bag = [];
   try { bag = JSON.parse(localStorage.getItem(KEY)) || []; } catch(e){ bag = []; }
+  // sincroniza a sacola salva com o config atual: preço/nome novos; some o que saiu da vitrine
+  bag = (Array.isArray(bag) ? bag : []).map(b => {
+    for (const p of C.produtos){ const v = p.variantes.find(v => String(v.variantId) === String(b.variantId));
+      if (v) return { ...b, nome: isSet(p.nome) ? p.nome : p.id, variante: v.nome, preco: num(v.preco), qtd: Math.max(1, Math.min(20, parseInt(b.qtd) || 1)) }; }
+    return null;
+  }).filter(Boolean);
   const saveBag = () => { try { localStorage.setItem(KEY, JSON.stringify(bag)); } catch(e){} renderBag(); };
   function addToBag(it){
     if (!isSet(it.variantId)){ toast("Este produto ainda não está configurado (falta o ID da variante)."); return; }
@@ -838,13 +849,17 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
     $("#bag-total").textContent = brl(total);
     $("#checkout-btn").disabled = !count;
     $("#bag-items").innerHTML = count ? bag.map((i, ix) => `
-      <li><span>${esc(i.nome)}${i.variante && i.variante !== "Único" ? `<small>${esc(i.variante)}</small>` : ""}<small>Qtd: ${i.qtd}</small></span>
+      <li><span>${esc(i.nome)}${i.variante && i.variante !== "Único" ? `<small>${esc(i.variante)}</small>` : ""}<span class="bag-qty"><button type="button" data-bq="-1" data-ix="${ix}" aria-label="Diminuir quantidade de ${esc(i.nome)}">−</button><output aria-live="polite">${i.qtd}</output><button type="button" data-bq="1" data-ix="${ix}" aria-label="Aumentar quantidade de ${esc(i.nome)}">+</button></span></span>
       <b>${i.preco ? brl(i.preco * i.qtd) : "—"}</b>
       <button class="rm" type="button" data-rm="${ix}">Remover</button></li>`).join("")
       : `<li class="bag-empty">Sua sacola está vazia.</li>`;
     updateSticky();
   }
-  $("#bag-items").addEventListener("click", e => { const b = e.target.closest("[data-rm]"); if (b){ bag.splice(+b.dataset.rm, 1); saveBag(); } });
+  $("#bag-items").addEventListener("click", e => {
+    const b = e.target.closest("[data-rm]"); if (b){ bag.splice(+b.dataset.rm, 1); saveBag(); return; }
+    const q = e.target.closest("[data-bq]"); if (q){ const it = bag[+q.dataset.ix]; if (!it) return;
+      it.qtd += +q.dataset.bq; if (it.qtd < 1) bag.splice(+q.dataset.ix, 1); else it.qtd = Math.min(20, it.qtd); saveBag(); }
+  });
   const dlg = $("#bag");
   $("#open-bag").addEventListener("click", () => dlg.showModal());
   $("#close-bag").addEventListener("click", () => dlg.close());
@@ -868,7 +883,7 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
 
   /* ---------- selos de confiança ---------- */
   const selos = [
-    ["i-lock", "Pagamento seguro Shopify"],
+    ["i-lock", "Pagamento seguro"],
     ["i-card", parcelas ? `Até ${parcelas}x ${juros}` : `Parcelamento no cartão`],
     ["i-shield", `${C.trocaDias} dias para troca`],
     ["i-truck", "Envio com rastreio"]
@@ -965,7 +980,10 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
     const vb = e.target.closest("[data-v]"), qb = e.target.closest("[data-q]");
     if (vb){ const p = C.produtos.find(x => x.id === card.dataset.id); sel[p.id] = +vb.dataset.v;
       card.querySelectorAll("[data-v]").forEach(b => b.setAttribute("aria-pressed", b === vb));
-      $("[data-price]", card).innerHTML = priceHtml(p.variantes[sel[p.id]]); }
+      const v = p.variantes[sel[p.id]]; $("[data-price]", card).innerHTML = priceHtml(v);
+      const foto = isSet(v.imagem) ? v.imagem : p.imagem, img = $(".card-media img", card);
+      if (img && isSet(foto)){ const tmp = document.createElement("div"); tmp.innerHTML = media(foto, img.alt, catIcon(p.categoria));
+        const n = tmp.firstElementChild; n.loading = "eager"; img.replaceWith(n); } }
     if (qb){ const inp = $("input", card); inp.value = Math.max(1, Math.min(20, (parseInt(inp.value) || 1) + +qb.dataset.q)); }
     if (e.target.closest("[data-buy]")){ const it = itemDo(card); if (isSet(it.variantId)) track.add(it); goCheckout([it]); }
     if (e.target.closest("[data-add]")) addToBag(itemDo(card));
@@ -1032,7 +1050,7 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
   function updateSticky(){
     const n = bag.reduce((s,i)=>s+i.qtd,0), tot = bag.reduce((s,i)=>s+(i.preco||0)*i.qtd,0);
     if (n){ sInfo.innerHTML = `<b>${n} ${n > 1 ? "itens" : "item"} · ${brl(tot)}</b>Pagamento seguro Shopify`; sBtn.textContent = "Finalizar compra"; sBtn.dataset.act = "bag"; }
-    else { sInfo.innerHTML = `<b>Decoração de Natal</b>${dataCurta ? `Peça até ${dataCurta} para chegar antes do Natal` : "Pagamento seguro Shopify"}`; sBtn.textContent = "Ver produtos"; sBtn.dataset.act = "shop"; }
+    else { sInfo.innerHTML = `<b>Decoração de Natal</b>${dataCurta ? `Peça até ${dataCurta} para chegar antes do Natal` : "Pagamento seguro"}`; sBtn.textContent = "Ver produtos"; sBtn.dataset.act = "shop"; }
   }
   sBtn.addEventListener("click", () => sBtn.dataset.act === "bag" ? dlg.showModal() : $("#produtos").scrollIntoView({behavior: reduceMotion ? "auto" : "smooth"}));
   // aparece depois que o hero sai da tela
