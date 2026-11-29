@@ -18,7 +18,7 @@
      ===================================================================== -->
 
 <title>Morada Natalina · Decoração de Natal com entrega antes do Natal</title>
-<meta name="description" content="Pisca-piscas, árvores de Natal, enfeites e itens de mesa para deixar sua casa acolhedora neste Natal. Compra segura pela Morada Mansa, com parcelamento.">
+<meta name="description" content="Mini projetor de Natal com discos de desenhos e velas de LED com controle remoto para deixar sua casa acolhedora neste Natal. Frete grátis e compra segura pela Morada Mansa, em até 3x sem juros.">
 <link rel="canonical" href="https://natal.moradamansa.com.br/">
 <meta name="theme-color" content="#0e2219">
 
@@ -27,9 +27,9 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Morada Natalina">
 <meta property="og:title" content="Morada Natalina · Decoração de Natal">
-<meta property="og:description" content="Pisca-piscas, árvores e enfeites para um Natal acolhedor. Peça a tempo de chegar antes do Natal.">
+<meta property="og:description" content="Projetor de Natal e velas de LED para um Natal acolhedor, sem fogo e sem tomada. Peça a tempo de chegar antes do Natal.">
 <meta property="og:url" content="https://natal.moradamansa.com.br/">
-<meta property="og:image" content="{{OG_IMAGEM_URL}}"><!-- 1200x630 px, JPG/WebP, URL absoluta -->
+<meta property="og:image" content="https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S98f0633514fd4868b109ce5476cd3ba0O.webp?width=1200"><!-- 1200x630 px, JPG/WebP, URL absoluta -->
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -49,181 +49,104 @@ window.MN_CONFIG = {
   loja: {
     urlBase: "https://moradamansa.com.br",   // domínio da loja Shopify, sem barra no fim
     cupom: "",                               // opcional: código aplicado no checkout (ex.: "NATAL10")
-    whatsapp: "{{WHATSAPP_NUMERO}}",         // só dígitos, com DDI e DDD: 5511999999999
+    whatsapp: "5511947285313",               // só dígitos, com DDI e DDD
     email: "contato@moradamansa.com.br",
-    razaoSocial: "{{RAZAO_SOCIAL}}",
-    cnpj: "{{CNPJ}}",
-    endereco: "{{ENDERECO_COMERCIAL}}"
+    razaoSocial: "Yago Amaral Lionel (MEI)",
+    cnpj: "70.246.423/0001-71",
+    endereco: "Rua José de Alencar, 111, Andar 3, Jardim Tupan, Barueri/SP, CEP 06435-010"
   },
 
   /* --- Prazo real do Natal (gera a urgência honesta, sem contagem falsa) - */
   natal: {
-    dataLimitePedido: "2026-12-15",          // último dia de pedido com entrega antes do Natal (AAAA-MM-DD). CONFIRMAR.
-    regioesTexto: "{{REGIOES_PRAZO}}"        // ex.: "Sul e Sudeste" ou "todo o Brasil"
+    dataLimitePedido: "2026-12-12",          // Sul/Sudeste (ADR do prazo de Natal). Demais regiões: 05/12.
+    regioesTexto: "Sul e Sudeste; para as demais regiões, peça até 05/12"
   },
 
   /* --- Frete e parcelamento --------------------------------------------- */
   frete: {
-    gratisAcimaDe: "{{FRETE_GRATIS_ACIMA_DE}}", // número, ex.: 199  (deixe "" se não houver frete grátis)
-    prazoTexto: "{{PRAZO_ENTREGA}}"             // ex.: "5 a 9 dias úteis"
+    gratisAcimaDe: "",                       // frete grátis em tudo (sem valor mínimo)
+    prazoTexto: "3 a 12 dias úteis"
   },
   parcelamento: {
-    maxParcelas: "{{PARCELAS_MAX}}",         // número, ex.: 6
+    maxParcelas: 3,                          // igual ao Mercado Pago (ADR-009)
     semJuros: true,
-    parcelaMinima: 10                        // valor mínimo de cada parcela, em R$
+    parcelaMinima: 10
   },
-  trocaDias: 7,                              // prazo de troca/devolução (CDC: mínimo 7 dias para compra online)
+  trocaDias: 7,
 
   /* --- Barra de aviso do topo (gira a cada 5 s) -------------------------- */
   avisos: [
     "Peça até {DATA_LIMITE} para receber antes do Natal",
-    "Frete grátis acima de {FRETE_GRATIS}",
+    "Frete grátis para todo o Brasil",
     "Parcele em até {PARCELAS}x {JUROS} no cartão"
   ],
 
-  /* --- Rastreio: Meta Pixel e GA4 ---------------------------------------
-     Deixe ativo:false até preencher os IDs. Eventos disparados:
-     ViewContent/view_item, AddToCart/add_to_cart, InitiateCheckout/begin_checkout.
-     A compra (Purchase) é registrada pelo checkout da Shopify, que já tem o pixel. */
+  /* --- Rastreio: Meta Pixel e GA4 (desligado até preencher os IDs) ------- */
   rastreio: {
-    ativo: false,
-    metaPixelId: "{{META_PIXEL_ID}}",
-    ga4Id: "{{GA4_MEASUREMENT_ID}}"           // formato G-XXXXXXXXXX
+    ativo: true,
+    metaPixelId: "1119954317333870",          // mesmo pixel da loja (Ads/Contas e IDs da Meta)
+    ga4Id: "{{GA4_MEASUREMENT_ID}}"
   },
 
   /* --- Categorias (o "id" liga a categoria aos produtos) ------------------ */
   categorias: [
-    { id: "pisca-pisca", nome: "Pisca-pisca", texto: "Luz quente para a casa toda", icone: "luzes" },
-    { id: "arvores",     nome: "Árvores",     texto: "Do canto da sala ao pé-direito alto", icone: "arvore" },
-    { id: "enfeites",    nome: "Enfeites",    texto: "Bolas, laços e ponteiras", icone: "bola" },
-    { id: "outros",      nome: "Mesa e casa", texto: "Guirlandas, tapetes e mesa posta", icone: "guirlanda" }
+    { id: "projecao", nome: "Projeção",       texto: "Cenas de Natal no teto e na parede", icone: "arvore" },
+    { id: "velas",    nome: "Velas de LED",   texto: "Luz quente na mesa, sem fogo",        icone: "luzes" }
   ],
 
   /* --- PRODUTOS ----------------------------------------------------------
-     Um objeto por produto. Cada produto tem 1 ou mais variantes (tamanho,
-     cor, metragem...). Preço em número (89.9), sem "R$".
-     variantId = ID da variante na Shopify (Admin > Produto > Variante, número no fim da URL).
-     imagem   = URL da foto (de preferência do CDN da Shopify, quadrada, mín. 800 px).  */
+     Produtos "Não listados" na Shopify: vendem pelo link, fora da vitrine da loja.
+     variantId = ID da variante na Shopify.  */
   produtos: [
     {
-      id: "p1", categoria: "pisca-pisca",
-      nome: "{{PRODUTO_1_NOME}}",
-      descricao: "{{PRODUTO_1_DESCRICAO}}",
-      imagem: "{{PRODUTO_1_IMAGEM}}",
-      selo: "",                                // opcional e verdadeiro (ex.: "Bivolt", "Uso interno e externo")
-      rotuloVariante: "Metragem",
+      id: "projetor", categoria: "projecao",
+      nome: "Mini Projetor de Natal USB com Discos",
+      descricao: "Encaixe o disco e projete trenó, árvore, renas ou boneco de neve no teto ou na parede. Liga em qualquer carregador de celular e a haste gira 360°.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S98f0633514fd4868b109ce5476cd3ba0O.webp",
+      selo: "Liga no USB",
+      rotuloVariante: "Kit",
       variantes: [
-        { nome: "{{PRODUTO_1_VARIANTE_1_NOME}}", preco: "{{PRODUTO_1_VARIANTE_1_PRECO}}", precoDe: "", variantId: "{{PRODUTO_1_VARIANTE_1_ID}}" },
-        { nome: "{{PRODUTO_1_VARIANTE_2_NOME}}", preco: "{{PRODUTO_1_VARIANTE_2_PRECO}}", precoDe: "", variantId: "{{PRODUTO_1_VARIANTE_2_ID}}" }
+        { nome: "24 discos de Natal", preco: 129.9, precoDe: "", variantId: "42932254834770" },
+        { nome: "6 discos de Natal",  preco: 79.9,  precoDe: "", variantId: "42932255064146" }
       ]
     },
     {
-      id: "p2", categoria: "pisca-pisca",
-      nome: "{{PRODUTO_2_NOME}}",
-      descricao: "{{PRODUTO_2_DESCRICAO}}",
-      imagem: "{{PRODUTO_2_IMAGEM}}",
-      selo: "",
-      rotuloVariante: "Cor da luz",
+      id: "velas", categoria: "velas",
+      nome: "Velas de LED com Controle Remoto",
+      descricao: "Velinhas que tremulam como chama de verdade e acendem todas juntas pelo controle. Sem fogo, sem fumaça, seguras perto de crianças e pets. Pilhas CR2032 não inclusas.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Sb3214f8ba67f4a9b89140f44f5c2b102w.webp",
+      selo: "Sem fogo",
+      rotuloVariante: "Kit",
       variantes: [
-        { nome: "{{PRODUTO_2_VARIANTE_1_NOME}}", preco: "{{PRODUTO_2_VARIANTE_1_PRECO}}", precoDe: "", variantId: "{{PRODUTO_2_VARIANTE_1_ID}}" },
-        { nome: "{{PRODUTO_2_VARIANTE_2_NOME}}", preco: "{{PRODUTO_2_VARIANTE_2_PRECO}}", precoDe: "", variantId: "{{PRODUTO_2_VARIANTE_2_ID}}" }
-      ]
-    },
-    {
-      id: "p3", categoria: "arvores",
-      nome: "{{PRODUTO_3_NOME}}",
-      descricao: "{{PRODUTO_3_DESCRICAO}}",
-      imagem: "{{PRODUTO_3_IMAGEM}}",
-      selo: "",
-      rotuloVariante: "Altura",
-      variantes: [
-        { nome: "{{PRODUTO_3_VARIANTE_1_NOME}}", preco: "{{PRODUTO_3_VARIANTE_1_PRECO}}", precoDe: "", variantId: "{{PRODUTO_3_VARIANTE_1_ID}}" },
-        { nome: "{{PRODUTO_3_VARIANTE_2_NOME}}", preco: "{{PRODUTO_3_VARIANTE_2_PRECO}}", precoDe: "", variantId: "{{PRODUTO_3_VARIANTE_2_ID}}" },
-        { nome: "{{PRODUTO_3_VARIANTE_3_NOME}}", preco: "{{PRODUTO_3_VARIANTE_3_PRECO}}", precoDe: "", variantId: "{{PRODUTO_3_VARIANTE_3_ID}}" }
-      ]
-    },
-    {
-      id: "p4", categoria: "enfeites",
-      nome: "{{PRODUTO_4_NOME}}",
-      descricao: "{{PRODUTO_4_DESCRICAO}}",
-      imagem: "{{PRODUTO_4_IMAGEM}}",
-      selo: "",
-      rotuloVariante: "Cor",
-      variantes: [
-        { nome: "{{PRODUTO_4_VARIANTE_1_NOME}}", preco: "{{PRODUTO_4_VARIANTE_1_PRECO}}", precoDe: "", variantId: "{{PRODUTO_4_VARIANTE_1_ID}}" },
-        { nome: "{{PRODUTO_4_VARIANTE_2_NOME}}", preco: "{{PRODUTO_4_VARIANTE_2_PRECO}}", precoDe: "", variantId: "{{PRODUTO_4_VARIANTE_2_ID}}" }
-      ]
-    },
-    {
-      id: "p5", categoria: "enfeites",
-      nome: "{{PRODUTO_5_NOME}}",
-      descricao: "{{PRODUTO_5_DESCRICAO}}",
-      imagem: "{{PRODUTO_5_IMAGEM}}",
-      selo: "",
-      rotuloVariante: "",                      // vazio = produto sem variação (esconde o seletor)
-      variantes: [
-        { nome: "Único", preco: "{{PRODUTO_5_PRECO}}", precoDe: "", variantId: "{{PRODUTO_5_VARIANT_ID}}" }
-      ]
-    },
-    {
-      id: "p6", categoria: "outros",
-      nome: "{{PRODUTO_6_NOME}}",
-      descricao: "{{PRODUTO_6_DESCRICAO}}",
-      imagem: "{{PRODUTO_6_IMAGEM}}",
-      selo: "",
-      rotuloVariante: "",
-      variantes: [
-        { nome: "Único", preco: "{{PRODUTO_6_PRECO}}", precoDe: "", variantId: "{{PRODUTO_6_VARIANT_ID}}" }
+        { nome: "6 velas",              preco: 109.9, precoDe: "", variantId: "42932254670930" },
+        { nome: "12 velas luz âmbar",   preco: 149.9, precoDe: "", variantId: "42932254605394" },
+        { nome: "12 velas efeito cera", preco: 169.9, precoDe: "", variantId: "42932254572626" },
+        { nome: "24 velas",             preco: 279.9, precoDe: "", variantId: "42932254638162" }
       ]
     }
   ],
 
-  /* --- KITS / COMBOS -------------------------------------------------------
-     Cada kit é um produto próprio na Shopify (com seu variantId).
-     precoDe = soma dos itens avulsos; a economia é calculada sozinha.
-     mostrar:false esconde a seção inteira. */
+  /* --- KITS / COMBOS: escondidos até existir um kit de verdade na Shopify -- */
   kits: {
-    mostrar: true,
-    itens: [
-      {
-        nome: "{{KIT_1_NOME}}",                // ex.: "Kit árvore completa"
-        descricao: "{{KIT_1_DESCRICAO}}",
-        inclui: ["{{KIT_1_ITEM_1}}", "{{KIT_1_ITEM_2}}", "{{KIT_1_ITEM_3}}"],
-        imagem: "{{KIT_1_IMAGEM}}",
-        preco: "{{KIT_1_PRECO}}", precoDe: "{{KIT_1_PRECO_AVULSO}}",
-        variantId: "{{KIT_1_VARIANT_ID}}", icone: "arvore"
-      },
-      {
-        nome: "{{KIT_2_NOME}}",
-        descricao: "{{KIT_2_DESCRICAO}}",
-        inclui: ["{{KIT_2_ITEM_1}}", "{{KIT_2_ITEM_2}}"],
-        imagem: "{{KIT_2_IMAGEM}}",
-        preco: "{{KIT_2_PRECO}}", precoDe: "{{KIT_2_PRECO_AVULSO}}",
-        variantId: "{{KIT_2_VARIANT_ID}}", icone: "luzes"
-      }
-    ]
+    mostrar: false,
+    itens: []
   },
 
-  /* --- AVALIAÇÕES ------------------------------------------------------------
-     Só publique avaliações e fotos REAIS de clientes (com autorização).
-     Enquanto não houver, deixe mostrar:false. */
+  /* --- AVALIAÇÕES: só reais. Escondidas até ter. ---------------------------- */
   avaliacoes: {
-    mostrar: true,
-    itens: [
-      { nome: "{{AVALIACAO_1_NOME}}", cidade: "{{AVALIACAO_1_CIDADE}}", nota: 5, texto: "{{AVALIACAO_1_TEXTO}}", foto: "{{AVALIACAO_1_FOTO}}" },
-      { nome: "{{AVALIACAO_2_NOME}}", cidade: "{{AVALIACAO_2_CIDADE}}", nota: 5, texto: "{{AVALIACAO_2_TEXTO}}", foto: "{{AVALIACAO_2_FOTO}}" },
-      { nome: "{{AVALIACAO_3_NOME}}", cidade: "{{AVALIACAO_3_CIDADE}}", nota: 5, texto: "{{AVALIACAO_3_TEXTO}}", foto: "{{AVALIACAO_3_FOTO}}" }
-    ]
+    mostrar: false,
+    itens: []
   },
 
   /* --- PERGUNTAS FREQUENTES -----------------------------------------------
-     {DATA_LIMITE}, {PRAZO}, {FRETE_GRATIS}, {PARCELAS}, {TROCA_DIAS} são trocados sozinhos. */
+     {DATA_LIMITE}, {PRAZO}, {PARCELAS}, {TROCA_DIAS} são trocados sozinhos. */
   faq: [
     { p: "Chega antes do Natal?", r: "Pedidos feitos até {DATA_LIMITE} chegam antes do Natal ({REGIOES}). O prazo normal de entrega é de {PRAZO}, e você recebe o código de rastreio por e-mail assim que o pedido sai." },
-    { p: "Quanto custa o frete?", r: "O frete é calculado no checkout pelo seu CEP. Acima de {FRETE_GRATIS}, o frete é grátis." },
-    { p: "Os pisca-piscas são 110 V ou 220 V?", r: "{{RESPOSTA_VOLTAGEM}}" },
+    { p: "Quanto custa o frete?", r: "O frete é grátis para todo o Brasil." },
+    { p: "Precisa de tomada 110 V ou 220 V?", r: "Não. O projetor liga no USB: serve qualquer carregador de celular, notebook ou power bank (o adaptador de tomada não vem junto). As velas funcionam com 1 pilha CR2032 cada (pilhas não inclusas)." },
+    { p: "O projetor funciona de dia?", r: "Ele aparece melhor com o ambiente escuro ou na penumbra, como todo projetor. A imagem é redonda e fica maior quanto mais longe da parede ou do teto." },
     { p: "Posso trocar ou devolver?", r: "Sim. Você tem {TROCA_DIAS} dias a partir do recebimento para pedir troca ou devolução, conforme o Código de Defesa do Consumidor. É só falar com a gente pelo WhatsApp ou e-mail." },
-    { p: "Quais as formas de pagamento?", r: "Cartão de crédito em até {PARCELAS}x {JUROS}, Pix e boleto. O pagamento é feito no checkout seguro da Shopify, da loja Morada Mansa." },
+    { p: "Quais as formas de pagamento?", r: "Cartão de crédito em até {PARCELAS}x {JUROS} e as demais formas do Mercado Pago. O pagamento é feito no checkout seguro da loja Morada Mansa." },
     { p: "Quem é a Morada Natalina?", r: "A Morada Natalina é a loja de Natal da Morada Mansa. O pedido, a nota e o atendimento são da Morada Mansa." }
   ]
 };
@@ -247,6 +170,7 @@ window.MN_CONFIG = {
   --max:1160px;
 }
 *,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink);background:var(--cream);}
 img,svg{display:block;max-width:100%}
@@ -553,7 +477,7 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
     <div>
       <p class="eyebrow">Natal 2026 · Coleção Morada Natalina</p>
       <h1 id="hero-title">A casa acesa, <em>do jeitinho</em> que o Natal pede.</h1>
-      <p class="lead">Pisca-piscas de luz quente, árvores cheias e enfeites escolhidos a dedo para deixar sua sala acolhedora, e chegar antes da ceia.</p>
+      <p class="lead">Cenas de Natal projetadas no teto e velinhas de luz quente que acendem pelo controle. Sem fogo, sem tomada e com tempo de chegar antes da ceia.</p>
       <div class="hero-cta">
         <a class="btn btn--gold" href="#produtos">Ver produtos</a>
         <a class="btn btn--ghost" href="#kits" id="hero-kits">Ver kits</a>
@@ -630,7 +554,7 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Por onde começar</p>
-      <h2 id="cat-title">Tudo para o Natal, em um só lugar</h2>
+      <h2 id="cat-title">Luz de Natal, do teto à mesa</h2>
     </div>
     <div class="cats" id="cats"></div>
   </div>
@@ -642,7 +566,7 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
     <div class="section-head">
       <p class="eyebrow">Vitrine</p>
       <h2 id="shop-title">Escolha, ajuste e leve</h2>
-      <p>Escolha o tamanho ou a cor, a quantidade, e siga direto para o pagamento seguro.</p>
+      <p>Escolha o kit e a quantidade, e siga direto para o pagamento seguro.</p>
     </div>
     <div class="filters" id="filters" role="group" aria-label="Filtrar por categoria"></div>
     <div class="grid" id="grid" aria-live="polite"></div>
@@ -677,8 +601,8 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
       </article>
       <article class="benefit">
         <svg aria-hidden="true"><use href="#i-bolt"/></svg>
-        <h3>Pisca-pisca seguro</h3>
-        <p id="ben-seguranca">{{TEXTO_SEGURANCA_PISCA}} <!-- ex.: certificação Inmetro, voltagem, uso interno/externo --></p>
+        <h3>Luz sem fogo e sem tomada</h3>
+        <p id="ben-seguranca">O projetor liga no USB (carregador de celular) e as velas funcionam a pilha. Nada de 110/220 V nem chama perto da toalha.</p>
       </article>
       <article class="benefit">
         <svg aria-hidden="true"><use href="#i-truck"/></svg>
@@ -710,24 +634,24 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Como decorar</p>
-      <h2 id="tips-title">Quatro passos para a árvore ficar linda</h2>
+      <h2 id="tips-title">Quatro ideias para a casa acender</h2>
     </div>
     <div class="tips">
       <article class="tip">
-        <div class="vis"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#a-arvore"/></svg></div>
-        <div class="txt"><h3>Abra bem os galhos</h3><p>Afofe galho por galho, de dentro para fora. É isso que deixa a árvore cheia.</p></div>
+        <div class="vis"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#a-luzes"/></svg></div>
+        <div class="txt"><h3>Projete no teto do quarto</h3><p>Aponte o projetor para o teto e apague a luz. A cena aparece maior e as crianças dormem olhando o trenó.</p></div>
       </article>
       <article class="tip">
-        <div class="vis"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#a-luzes"/></svg></div>
-        <div class="txt"><h3>Luzes primeiro</h3><p>Enrole o pisca-pisca de baixo para cima, entrando no miolo. Conte uns 100 LEDs por cada 30 cm de altura.</p></div>
+        <div class="vis"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#a-arvore"/></svg></div>
+        <div class="txt"><h3>Troque a cena a cada noite</h3><p>Com os discos, dá para mudar o desenho todo dia até o Natal. Vira uma pequena tradição da família.</p></div>
       </article>
       <article class="tip">
         <div class="vis"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#a-bola"/></svg></div>
-        <div class="txt"><h3>Bolas em três tamanhos</h3><p>As grandes vão perto do tronco, as médias no meio e as pequenas nas pontas. Fica com profundidade.</p></div>
+        <div class="txt"><h3>Velas em grupos ímpares</h3><p>Agrupe de 3 em 3 ou de 5 em 5, perto de pratos e taças. A luz baixa deixa a ceia mais íntima.</p></div>
       </article>
       <article class="tip">
         <div class="vis"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#a-guirlanda"/></svg></div>
-        <div class="txt"><h3>Repita as cores</h3><p>Escolha duas ou três cores e repita na guirlanda, na mesa e no tapete. A casa toda conversa.</p></div>
+        <div class="txt"><h3>Use onde vela de verdade não pode</h3><p>Dentro de potes de vidro, perto de cortinas, no banheiro ou ao alcance das crianças. Sem fogo, sem susto.</p></div>
       </article>
     </div>
   </div>
