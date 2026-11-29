@@ -90,6 +90,7 @@ window.MN_CONFIG = {
 
   /* --- Categorias (o "id" liga a categoria aos produtos) ------------------ */
   categorias: [
+    { id: "arvores",  nome: "Árvores",        texto: "Do pinheiro de 90 cm à mini de mesa", icone: "arvore" },
     { id: "projecao", nome: "Projeção",       texto: "Cenas de Natal no teto e na parede", icone: "arvore" },
     { id: "velas",    nome: "Velas de LED",   texto: "Luz quente na mesa, sem fogo",        icone: "luzes" }
   ],
@@ -98,6 +99,80 @@ window.MN_CONFIG = {
      Produtos "Não listados" na Shopify: vendem pelo link, fora da vitrine da loja.
      variantId = ID da variante na Shopify.  */
   produtos: [
+    {
+      id: "arvore-feltro", categoria: "arvores",
+      nome: "Árvore de Natal de Feltro Infantil (1 m)",
+      descricao: "A árvore que as crianças montam e desmontam quantas vezes quiserem: os enfeites de feltro se prendem e se soltam, sem cola e sem nada que quebre. Cerca de 1 m de altura, para pendurar na parede ou na porta. Modelo Papai Noel (26 enfeites) ou Clássica (32 enfeites), com ou sem pisca de 5 m (pilhas não inclusas).",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Se3cbc69eb65e4a509a47384d5e017e6fJ.webp",
+      selo: "Para as crianças",
+      rotuloVariante: "Modelo",
+      variantes: [
+        { nome: "Papai Noel, 26 enfeites", preco: 89.9, precoDe: "", variantId: "42932272627794", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S984d5520d89842b8b008ada635442e8cg.webp" },
+        { nome: "Papai Noel + pisca 5 m", preco: 99.9, precoDe: "", variantId: "42932272595026", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S6ac35437a0114cc98a9339b3af939c2bm.webp?v=1795966075" },
+        { nome: "Clássica, 32 enfeites", preco: 89.9, precoDe: "", variantId: "42932272726098", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S5e05e4557ab041d19526088a15cd009cZ.webp" },
+        { nome: "Clássica + pisca 5 m", preco: 99.9, precoDe: "", variantId: "42932272562258", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S0ac63469e8db4f619738582663a9f821r.webp" }
+      ]
+    },
+    {
+      id: "arvore-decorada", categoria: "arvores",
+      nome: "Árvore de Natal Pequena Decorada com LED",
+      descricao: "Chega pronta, com laços, bolinhas e pinhas. Já vem com fio de LED. Escolha a altura (20, 30 ou 40 cm) e o estilo: vermelha, dourada ou prata.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S373ec2c6fc144ac3844b7df24348a723X.webp",
+      selo: "Já vem decorada",
+      rotuloVariante: "Modelo",
+      variantes: [
+        { nome: "20 cm vermelha", preco: 79.9, precoDe: "", variantId: "42932271775826", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S8b34bcfb2c7a4cdcb561855e4c05383fZ.webp" },
+        { nome: "20 cm dourada", preco: 79.9, precoDe: "", variantId: "42932271611986", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Se59e7523bb5844c6abf4cd352e9d163dH.webp" },
+        { nome: "20 cm prata", preco: 79.9, precoDe: "", variantId: "42932271808594", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Sb4dcd7406b2e490ba47cf1b1301b3aa7w.webp" },
+        { nome: "30 cm vermelha", preco: 99.9, precoDe: "", variantId: "42932271546450", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S8b34bcfb2c7a4cdcb561855e4c05383fZ.webp" },
+        { nome: "30 cm dourada", preco: 99.9, precoDe: "", variantId: "42932271513682", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Se59e7523bb5844c6abf4cd352e9d163dH.webp" },
+        { nome: "30 cm prata", preco: 99.9, precoDe: "", variantId: "42932271448146", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Sb4dcd7406b2e490ba47cf1b1301b3aa7w.webp" },
+        { nome: "40 cm vermelha", preco: 139.9, precoDe: "", variantId: "42932271186002", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S8b34bcfb2c7a4cdcb561855e4c05383fZ.webp" },
+        { nome: "40 cm dourada", preco: 139.9, precoDe: "", variantId: "42932271284306", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Se59e7523bb5844c6abf4cd352e9d163dH.webp" },
+        { nome: "40 cm prata", preco: 139.9, precoDe: "", variantId: "42932271218770", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Sb4dcd7406b2e490ba47cf1b1301b3aa7w.webp" }
+      ]
+    },
+    {
+      id: "arvore-40-prata", categoria: "arvores",
+      nome: "Árvore de Mesa 40 cm Prata com LED",
+      descricao: "Tire da caixa e pronto: já vem montada, enfeitada no tom prata (laços, bolinhas e pinhas) e com fio de LED de luz branca quente. Vaso trançado prateado. Ideal para apartamento, escritório ou mesa da ceia.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S48c484f97b764435b31e9e250eee1bdbX.webp?v=1795966010",
+      selo: "Pronta para usar",
+      rotuloVariante: "",
+      variantes: [
+        { nome: "40 cm, prata", preco: 129.9, precoDe: "", variantId: "42932270727250" }
+      ]
+    },
+    {
+      id: "mini-arvore-led", categoria: "arvores",
+      nome: "Mini Árvore de Natal com Luz de LED",
+      descricao: "Pinheirinho com pontas nevadas e fio de LED, sobre base de madeira. Luz branca quente (amarelada) ou colorida, em 4 alturas: 15, 20, 25 ou 30 cm. A luz funciona com caixinha de pilha (pilhas não inclusas).",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S883e3b4ac6344615b94682dce0d2bbabU.webp",
+      selo: "Cabe em qualquer canto",
+      rotuloVariante: "Tamanho e luz",
+      variantes: [
+        { nome: "15 cm, branca quente", preco: 49.9, precoDe: "", variantId: "42932272037970", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S68755ab4d2f74d2892558f8b1c3e8d42e.webp?v=1795965969" },
+        { nome: "15 cm, colorida", preco: 49.9, precoDe: "", variantId: "42932272169042", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S883e3b4ac6344615b94682dce0d2bbabU.webp" },
+        { nome: "20 cm, branca quente", preco: 54.9, precoDe: "", variantId: "42932272005202", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S68755ab4d2f74d2892558f8b1c3e8d42e.webp?v=1795965969" },
+        { nome: "20 cm, colorida", preco: 54.9, precoDe: "", variantId: "42932272136274", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S883e3b4ac6344615b94682dce0d2bbabU.webp" },
+        { nome: "25 cm, branca quente", preco: 64.9, precoDe: "", variantId: "42932271972434", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S68755ab4d2f74d2892558f8b1c3e8d42e.webp?v=1795965969" },
+        { nome: "25 cm, colorida", preco: 64.9, precoDe: "", variantId: "42932272103506", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S883e3b4ac6344615b94682dce0d2bbabU.webp" },
+        { nome: "30 cm, branca quente", preco: 74.9, precoDe: "", variantId: "42932271939666", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S68755ab4d2f74d2892558f8b1c3e8d42e.webp?v=1795965969" },
+        { nome: "30 cm, colorida", preco: 74.9, precoDe: "", variantId: "42932272070738", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S883e3b4ac6344615b94682dce0d2bbabU.webp" }
+      ]
+    },
+    {
+      id: "pinheiro-60-90", categoria: "arvores",
+      nome: "Árvore de Natal Pinheiro Verde 60 ou 90 cm",
+      descricao: "Pinheiro verde tradicional, do tamanho certo para apartamento ou cima do móvel. Galhos com haste de aço flexível (60 ou 90 galhos), monta em minutos. Enviado do Brasil. Enfeites e luzes não acompanham.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Aaec84242613045ecb09d4896184f9c3ao_8d5c1e45-0d08-4d73-81c2-b17d44c17a2d.webp?v=1795966221",
+      selo: "Envio do Brasil",
+      rotuloVariante: "Altura",
+      variantes: [
+        { nome: "60 cm", preco: 109.9, precoDe: "", variantId: "42932271874130" },
+        { nome: "90 cm", preco: 149.9, precoDe: "", variantId: "42932271906898" }
+      ]
+    },
     {
       id: "projetor", categoria: "projecao",
       nome: "Mini Projetor de Natal USB com Discos",
