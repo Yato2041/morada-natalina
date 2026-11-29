@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://natal.moradamansa.com.br/sitemap.xml
