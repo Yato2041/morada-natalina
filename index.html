@@ -92,7 +92,9 @@ window.MN_CONFIG = {
   categorias: [
     { id: "arvores",  nome: "Árvores",        texto: "Do pinheiro de 90 cm à mini de mesa", icone: "arvore" },
     { id: "projecao", nome: "Projeção",       texto: "Cenas de Natal no teto e na parede", icone: "arvore" },
-    { id: "velas",    nome: "Velas de LED",   texto: "Luz quente na mesa, sem fogo",        icone: "luzes" }
+    { id: "velas",    nome: "Velas de LED",   texto: "Luz quente na mesa, sem fogo",        icone: "luzes" },
+    { id: "luzes",    nome: "Luzes e piscas", texto: "Pisca, cortina, cascata e luz solar", icone: "luzes" },
+    { id: "presentes", nome: "Presentes",     texto: "Mimos que acendem",                   icone: "bola" }
   ],
 
   /* --- PRODUTOS ----------------------------------------------------------
@@ -198,6 +200,128 @@ window.MN_CONFIG = {
         { nome: "12 velas luz âmbar",   preco: 149.9, precoDe: "", variantId: "42932254605394", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S387f0ab9dfef4765960599749707eaefi.webp" },
         { nome: "12 velas efeito cera", preco: 169.9, precoDe: "", variantId: "42932254572626", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S54055043040541af90c5168ce444ff2aU.webp" },
         { nome: "24 velas",             preco: 279.9, precoDe: "", variantId: "42932254638162", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Sa950f72a3c1d46d7bf648e58826598aa0.webp" }
+      ]
+    },
+    {
+      id: "pisca-100", categoria: "luzes",
+      nome: "Pisca-Pisca de Natal 100 LEDs 9 m",
+      descricao: "O pisca clássico para a árvore, a janela ou a varanda: 100 LEDs em 9 m de fio transparente, com 8 funções de efeito. Tensão 127 V (não usar em tomada 220 V).",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Afea07a9571ee4f758411dceeafeebc13R.webp",
+      selo: "Envio do Brasil",
+      rotuloVariante: "Cor",
+      variantes: [
+        { nome: "Colorido",      preco: 109.9, precoDe: "", variantId: "42932615839826", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Afea07a9571ee4f758411dceeafeebc13R.webp" },
+        { nome: "Branco frio",   preco: 109.9, precoDe: "", variantId: "42932615872594", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Adc98bb25a1264c23b62768cc326c5a98c.webp" },
+        { nome: "Branco quente", preco: 109.9, precoDe: "", variantId: "42932615905362", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/A3aef69629f324e53af666521edc00b5b5.webp" }
+      ]
+    },
+    {
+      id: "pisca-rgb", categoria: "luzes",
+      nome: "Pisca-Pisca RGB 10 m com App",
+      descricao: "Fio de luz RGB de 10 m que muda de cor pelo celular (app via Bluetooth) ou pelo controle remoto. Liga no USB: carregador de celular, notebook ou power bank.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/A9231ec53750747f5a2ca0f0218fafaear.webp",
+      selo: "Muda de cor",
+      rotuloVariante: "",
+      variantes: [
+        { nome: "10 m", preco: 183.9, precoDe: "", variantId: "42932615544914" }
+      ]
+    },
+    {
+      id: "cortina-320", categoria: "luzes",
+      nome: "Cortina de Luz 320 LEDs 3 x 3 m",
+      descricao: "Uma parede de luz para a janela, atrás da árvore ou no fundo da mesa da ceia. 8 funções no botão (fixa ou piscando) e liga no USB. Não acompanha o tecido da foto.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Ae1dd0119e0ed4c559c0bd95e9726bd5dB.webp",
+      selo: "Liga no USB",
+      rotuloVariante: "Cor",
+      variantes: [
+        { nome: "Branco frio",   preco: 297.9, precoDe: "", variantId: "42932615315538" },
+        { nome: "Branco quente", preco: 297.9, precoDe: "", variantId: "42932615348306" }
+      ]
+    },
+    {
+      id: "cascata-200", categoria: "luzes",
+      nome: "Cascata de Natal 200 LEDs 5 m",
+      descricao: "200 LEDs em 5 m de fio, com luz fixa (não pisca), para o beiral, a janela ou a parede. Escolha a cor e a tensão da sua casa (110 V ou 220 V).",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Aaca8fdd2839e49cf98cd6d30b23523cdA.webp",
+      selo: "110 V ou 220 V",
+      rotuloVariante: "Cor e tensão",
+      variantes: [
+        { nome: "Branco quente 110 V", preco: 275.9, precoDe: "", variantId: "42932615741522" },
+        { nome: "Branco frio 110 V",   preco: 275.9, precoDe: "", variantId: "42932615774290" },
+        { nome: "Branco quente 220 V", preco: 275.9, precoDe: "", variantId: "42932615708754" },
+        { nome: "Branco frio 220 V",   preco: 275.9, precoDe: "", variantId: "42932615675986" }
+      ]
+    },
+    {
+      id: "meteoros", categoria: "luzes",
+      nome: "Cascata Chuva de Meteoros 8 Tubos",
+      descricao: "Os LEDs acendem em sequência dentro de cada tubo e escorrem como chuva de meteoros. 8 tubos de 50 cm ligados por fio transparente. Liga na tomada.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Aae099971165e48dc9e3a80a0f2ae474bf.webp",
+      selo: "Efeito meteoro",
+      rotuloVariante: "Cor",
+      variantes: [
+        { nome: "Colorido",      preco: 253.9, precoDe: "", variantId: "42932615381074", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Aae099971165e48dc9e3a80a0f2ae474bf.webp" },
+        { nome: "Branco quente", preco: 253.9, precoDe: "", variantId: "42932615413842", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/A6de72fe1402343aca0c79f7aad8256f56.webp" },
+        { nome: "Branco frio",   preco: 253.9, precoDe: "", variantId: "42932615446610", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/A224717a2c1354e6b902347d81291f5648.webp" }
+      ]
+    },
+    {
+      id: "estrelas", categoria: "luzes",
+      nome: "Cordão de Luz de Estrelas 5 m",
+      descricao: "40 estrelinhas de LED em luz branca quente, para a árvore, a cabeceira ou a mesa da ceia. Funciona com pilhas AA (não inclusas), então vai em qualquer canto.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Ac9e1e40d2103460c8542a45310db4a6eG.webp",
+      selo: "A pilha",
+      rotuloVariante: "",
+      variantes: [
+        { nome: "5 m, 40 estrelas", preco: 137.9, precoDe: "", variantId: "42932615807058" }
+      ]
+    },
+    {
+      id: "solar", categoria: "luzes",
+      nome: "Luzes Solares de Natal para Jardim",
+      descricao: "Fio de luz colorido para o jardim e a varanda, sem tomada: a placa solar carrega de dia e acende sozinha ao escurecer. 8 modos, resistente à água.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/S89087bd82a4b41d79cd11d64eacdb178i.webp",
+      selo: "Sem tomada",
+      rotuloVariante: "Tamanho",
+      variantes: [
+        { nome: "22 m, 200 LEDs", preco: 126.9, precoDe: "", variantId: "42932615217234" },
+        { nome: "32 m, 300 LEDs", preco: 133.9, precoDe: "", variantId: "42932615250002" }
+      ]
+    },
+    {
+      id: "projetor-16", categoria: "projecao",
+      nome: "Projetor de Natal com 16 Desenhos",
+      descricao: "Espalha árvores, flocos de neve e estrelas coloridos na fachada, na parede ou no teto. Alcance de 3 a 8 m. Bivolt. Não é à prova d'água: lá fora, use em local coberto.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/A8b98ddc21305467ab4249d460b3a869dq.webp",
+      selo: "Bivolt",
+      rotuloVariante: "",
+      variantes: [
+        { nome: "16 desenhos", preco: 183.9, precoDe: "", variantId: "42932615118930" }
+      ]
+    },
+    {
+      id: "lampada-e27", categoria: "projecao",
+      nome: "Lâmpada Projetora de Natal E27",
+      descricao: "Troque uma lâmpada comum por esta e o cômodo vira Natal: projeta desenhos natalinos em movimento no teto e nas paredes. Bocal E27, bivolt, 4 W. Para ambientes internos.",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Ade16788230a442e392fde3d208dba7ec7.webp",
+      selo: "Encaixa no bocal",
+      rotuloVariante: "",
+      variantes: [
+        { nome: "Bocal E27, bivolt", preco: 183.9, precoDe: "", variantId: "42932615086162" }
+      ]
+    },
+    {
+      id: "rosa", categoria: "presentes",
+      nome: "Rosa Encantada com LED na Cúpula",
+      descricao: "Presente que não murcha: rosa com caule dourado numa cúpula de acrílico, iluminada por LED. Cerca de 15 x 8,5 cm. Funciona com pilhas de botão (3 já inclusas).",
+      imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Ac293bc4c179e4319986c98b5a1f08d8es.webp",
+      selo: "Para presentear",
+      rotuloVariante: "Cor",
+      variantes: [
+        { nome: "Vermelha", preco: 79.9, precoDe: "", variantId: "42932614889554", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Ac4111fcdbfe244788aab87d0a67b06c8m.webp" },
+        { nome: "Rosa",     preco: 82.9, precoDe: "", variantId: "42932614922322", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/A3de8e7a13a7249fe9e327577ce097a3bd.webp" },
+        { nome: "Roxa",     preco: 82.9, precoDe: "", variantId: "42932614824018", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Affe18bcf50e544f99443dd0c2501a0ffo.webp" },
+        { nome: "Branca",   preco: 82.9, precoDe: "", variantId: "42932614856786", imagem: "https://cdn.shopify.com/s/files/1/0607/0032/8018/files/Af21135bf4d2a4cfdb00a8bf0d6e9dc64O.webp" }
       ]
     }
   ],
