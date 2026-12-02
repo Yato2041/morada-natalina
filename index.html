@@ -1011,6 +1011,7 @@ dialog.bag::backdrop{background:rgba(10,25,18,.55)}
     if (isSet(C.loja.cupom)) q.set("discount", C.loja.cupom);
     q.set("ref", "morada-natalina");
     q.set("attributes[origem]", "morada-natalina");
+    q.set("storefront", "true"); // ADR-035: vai para a sacola da loja, onde está o botão do Pix com 5% (o checkout normal não mostra Pix)
     // repassa UTMs do anúncio para o checkout (atribuição)
     new URLSearchParams(location.search).forEach((v, k) => { if (/^(utm_|fbclid|gclid)/.test(k)) q.set(k, v); });
     return `${base}/cart/${linhas}?${q}`;
